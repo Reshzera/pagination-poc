@@ -23,9 +23,6 @@ function App() {
 
       setPosts(response.items);
       setTotal(response.total);
-    } catch (err) {
-      if (err instanceof Error && err.name === "AbortError") return;
-      setError("Nao foi possivel carregar os dados.");
     } finally {
       setLoading(false);
     }
